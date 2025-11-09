@@ -164,10 +164,12 @@ export default function AdminNotesFilterAndSearch({
                   {filterOptions?.universities.map((university) => (
                     <SelectItem key={university} value={university}>
                       {university === "MediCaps University"
-                        ? "IPS University"
-                        : university === "COER University"
-                          ? "College of Engineering Roorkee"
-                          : university}
+                        ? "MediCaps University"
+                        : university === "IPS University"
+                          ? "IPS University"
+                          : university === "COER University"
+                            ? "College of Engineering Roorkee"
+                            : university}
                     </SelectItem>
                   ))}
                 </SelectContent>
