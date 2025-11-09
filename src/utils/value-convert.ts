@@ -7,6 +7,7 @@ export function convertSanityValueToPrismaValue(
     university: {
       medicaps: "MEDICAPS",
       ips: "IPS",
+      coer: "COER",
     },
     degree: {
       "btech-cse": "BTECH_CSE",

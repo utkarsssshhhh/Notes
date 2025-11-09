@@ -852,6 +852,7 @@ export function AdminPremiumGrantForm({
                       <SelectContent>
                         <SelectItem value="MEDICAPS">Medicaps</SelectItem>
                         <SelectItem value="IPS">IPS</SelectItem>
+                        <SelectItem value="COER">COER</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>
@@ -1444,6 +1445,7 @@ export function AdminPremiumGrantForm({
                       <SelectContent>
                         <SelectItem value="MEDICAPS">Medicaps</SelectItem>
                         <SelectItem value="IPS">IPS</SelectItem>
+                        <SelectItem value="COER">COER</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>

@@ -122,6 +122,7 @@ enum Role {
 enum University {
   MEDICAPS
   IPS
+  COER
 }
 
 enum Degree {
